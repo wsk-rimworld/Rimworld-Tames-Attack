@@ -15,7 +15,7 @@ namespace aRandomKiwi.KFM
         public class InitDesignators
         {
             [HarmonyPostfix]
-            public static void Listener(InitDesignators __instance, ref List<Designator> ___desList)
+            public static void Listener(ref List<Designator> ___desList)
             {
                 ___desList.Add(new Designator_Kill());
                 ___desList.Add(new Designator_DKill());
